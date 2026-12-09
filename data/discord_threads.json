@@ -1,36 +1,19 @@
 {
-  "2026-12-01": [
+  "2026-12-09": [
     {
-      "question_id": "t3_1i3gep5",
+      "question_id": "t3_1nfcngp",
       "revealed": false,
-      "thread_id": "1577576203399991316"
+      "thread_id": "1580373133532340295"
     },
     {
-      "question_id": "t3_1ik54i5",
+      "question_id": "t3_1cahxuu",
       "revealed": false,
-      "thread_id": "1577576212782522401"
+      "thread_id": "1580373144093589504"
     },
     {
-      "question_id": "t3_1njfbtf",
+      "question_id": "t3_10b7inp",
       "revealed": false,
-      "thread_id": "1577576222316175475"
-    }
-  ],
-  "2026-12-08": [
-    {
-      "question_id": "t3_tzmwet",
-      "revealed": false,
-      "thread_id": "1579969919037087766"
-    },
-    {
-      "question_id": "t3_1sl5kta",
-      "revealed": false,
-      "thread_id": "1579969928549638367"
-    },
-    {
-      "question_id": "t3_1ui9dti",
-      "revealed": false,
-      "thread_id": "1579969937802404066"
+      "thread_id": "1580373154554183855"
     }
   ]
 }
